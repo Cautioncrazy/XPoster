@@ -1,0 +1,7 @@
+gradio
+twscrape
+watchdog
+tweepy
+requests
+python-dotenv
+httpx
